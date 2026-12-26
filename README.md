@@ -31,6 +31,20 @@ Alongside my professional QA experience, I am expanding my knowledge of automati
 
 ---
 
+## 🏆 Awards, Recognition & Professional Development
+
+### 1. Best QA of the Quarter Award
+- Received the **Best QA of the Quarter Award twice**.
+- Recognized for contributions and performance in Software Quality Assurance.
+- Demonstrated commitment to software quality, testing excellence and continuous improvement.
+
+### 2. Business Communication Training – 17 Weeks
+- Selected by my organization for a **17-week Business Communication Training program**.
+- Successfully completed the organization-sponsored training.
+- Strengthened professional communication and workplace collaboration skills.
+
+---
+
 ## 🛠️ Skills & Expertise
 
 ### 1. Software Quality Assurance
