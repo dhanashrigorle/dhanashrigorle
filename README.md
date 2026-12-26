@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Dhanashri Gorle
 
-### Software QA Engineer | 8 Years of Experience | Manual & API Testing | AI & Automation Enthusiast
+### Senior Software QA Engineer | 8 Years of Experience | Manual & API Testing | AI & Automation Enthusiast
 
 Welcome to my GitHub profile!
 
-I am a Software QA professional with **8 years of experience in Software Quality Assurance**, specializing in Manual Testing and API Testing across multiple application domains.
+I am a Senior Software QA professional with **8 years of experience in Software Quality Assurance**, specializing in Manual Testing and API Testing across multiple application domains.
 
 My experience includes understanding business requirements, preparing test scenarios and test cases, executing functional and regression testing, validating APIs, identifying defects and ensuring overall software quality.
 
