@@ -1,82 +1,146 @@
 # 👋 Hi, I'm Dhanashri Gorle
 
-### Software QA Tester | AI Learner | Aspiring AI Tool Builder
+### Software QA Engineer | 8 Years of Experience | Manual & API Testing | AI & Automation Enthusiast
 
 Welcome to my GitHub profile!
 
-I am a Software QA Tester passionate about delivering quality software, identifying defects, designing effective test cases, and improving overall user experience.
+I am a Software QA professional with **8 years of experience in Software Quality Assurance**, specializing in Manual Testing and API Testing across multiple application domains.
 
-Alongside my QA journey, I am exploring Artificial Intelligence and leveraging AI tools like ChatGPT to develop practical solutions that simplify workflows and improve productivity.
+My experience includes understanding business requirements, preparing test scenarios and test cases, executing functional and regression testing, validating APIs, identifying defects and ensuring overall software quality.
+
+I enjoy identifying repetitive QA activities and developing practical solutions to improve productivity. I have developed Python-based QA productivity tools with ChatGPT assistance that are currently used by my QA team.
+
+Alongside my professional QA experience, I am expanding my knowledge of automation testing, Artificial Intelligence and AI-assisted software testing through practical learning and certifications.
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🔍 Software QA Tester passionate about software quality and continuous improvement.
-- 🧪 Focused on Manual Testing and Functional Testing.
-- 📝 Interested in Test Case Design, Test Scenario Creation and Bug Reporting.
-- 🔎 Exploring API Testing and software testing practices.
+- 💼 8 years of experience in Software Quality Assurance.
+- 🧪 Professional experience in Manual and Functional Testing.
+- 🔎 Experience in API Testing.
+- 📝 Test Case Design and Test Scenario Creation.
+- 🔄 Functional, Regression and UAT Testing.
+- 🐞 Defect Identification, Bug Reporting and Tracking.
+- 📊 QA and UAT sprint activity validation.
+- 📐 Knowledge of Boundary Value Analysis and Positive & Negative Testing.
+- 🐍 Developed Python-based QA productivity tools with ChatGPT assistance.
 - 🤖 Exploring Artificial Intelligence, Generative AI and Agentic AI.
-- 🐍 Building Python-based productivity tools with ChatGPT assistance.
-- 🚀 Interested in developing practical solutions for real-world problems.
-- 📚 Continuously learning and improving my technical skills.
+- 🚀 Exploring Playwright automation with Claude AI and MCP.
+- 📚 Passionate about continuous learning and improving software quality.
 
 ---
 
 ## 🛠️ Skills & Expertise
 
-**Software Quality Assurance**
+### 1. Software Quality Assurance
+
 - Manual Testing
 - Functional Testing
-- Test Case Design
-- Test Scenario Creation
-- Bug Reporting
-- Test Execution
 - Regression Testing
 - API Testing
+- User Acceptance Testing (UAT)
+- Test Case Design
+- Test Scenario Creation
+- Test Execution
+- Positive & Negative Testing
+- Boundary Value Analysis
+- Defect Identification and Reporting
+- QA Sprint Activities
+- Requirement Understanding
+- Application Validation
 
-**Technology & Tools**
-- Python (AI-assisted project development)
-- GitHub
-- Visual Studio Code
-- ChatGPT
-- AI Tools
-- Playwright (Learning)
+### 2. Testing Tools & Technologies
+
+| Tool | Skills / Usage |
+|---|---|
+| Jira | Defect Tracking and Project Tracking |
+| Postman | API Testing |
+| Qase | Test Case Management |
+| Katalon Studio | Automation Testing – Knowledge |
+| Playwright | Basic Concepts – Currently Exploring |
+| Python | QA Productivity Tool Development with AI Assistance |
+| GitHub | Repository and Portfolio Management |
+| Visual Studio Code | Development Environment |
+
+### 3. AI Tools & Technologies
+
+- ChatGPT – Learning, Problem Solving and Python Tool Development
+- Claude AI – AI-Assisted Playwright Development Exploration
+- MCP – Model Context Protocol Integration Exploration
+- Generative AI – Learning and Practical Exploration
+- Large Language Models (LLMs) – Learning
+- Prompt Engineering – Certified
+- RAG (Retrieval-Augmented Generation) – Learning
+- AI Agents and Agentic AI – Learning and Exploration
+- AI APIs and Integrations – Learning
 
 ---
 
-## 🚀 Projects & Work
+## 🎓 Certifications & Professional Learning
+
+### Completed Certifications
+
+- **Prompt Engineering Certification**
+
+### Currently Pursuing
+
+- **Mastering Claude AI: Prompting, APIs, RAG, and MCP**
+
+This learning journey is helping me strengthen my understanding of AI tools, prompt design, Claude AI capabilities, API integrations, RAG concepts and MCP.
+
+---
+
+## 🚀 Projects & Professional Work
 
 ### 1. QA Testing Portfolio
 
-A collection of practical software testing documentation and QA-related work.
+A collection of practical software testing documentation and QA-related work demonstrating my testing knowledge and professional experience.
 
 **Includes:**
-- Test Cases
-- Test Scenarios
+- Test Strategies and Test Plans
+- Test Cases and Test Scenarios
 - Sample Bug Reports
 - Test Execution Reports
-- Testing Documentation
+- Functional Testing Documentation
+- API Testing Examples
+- Automation Testing Exploration
 
 ### 2. Global Trade Finder
 
-An application project focused on helping users explore global import-export opportunities through trade information.
+An application concept focused on helping users explore global import-export opportunities through international trade information.
+
+**Objective:**
+
+To simplify access to trade-related information and help users explore product and market opportunities across countries.
 
 ### 3. AI Learning & Experiments
 
-Exploring AI concepts and working towards building useful AI-powered applications and productivity solutions.
+Exploring Artificial Intelligence concepts and practical AI-powered applications.
+
+**Focus Areas:**
+- AI Fundamentals
+- Generative AI
+- LLMs
+- Prompt Engineering
+- RAG
+- AI Agents
+- MCP
+- AI Applications in Software Testing
 
 ---
 
-## 🛠️ Python-Based Tools & Automation Projects
+## 🐍 Python-Based QA Productivity Tools
 
-I enjoy identifying repetitive QA activities and exploring ways to simplify them through practical automation solutions.
+I enjoy identifying repetitive QA activities and exploring practical solutions to simplify workflows and improve team productivity.
+
+I developed the following Python-based tools with ChatGPT assistance. These tools are currently used by my QA team.
 
 ### 1. Sprint Deck Summary
 
-**Technology:** Python | ChatGPT-assisted Development
+**Technology:** Python | ChatGPT-Assisted Development
 
-A Python-based QA productivity tool designed to consolidate and summarise key QA and UAT activities performed throughout a sprint.
+A QA productivity tool designed to consolidate and summarize key QA and UAT activities performed throughout a sprint.
 
 **Key Features:**
 - QA & UAT Ticket Validation Tracking
@@ -91,9 +155,9 @@ To provide a consolidated overview of sprint-level QA activities, improve testin
 
 ### 2. Daily QA & UAT Ticket Validation Status
 
-**Technology:** Python | ChatGPT-assisted Development
+**Technology:** Python | ChatGPT-Assisted Development
 
-A Python-based reporting tool designed to streamline daily QA and UAT ticket validation status updates through email communication.
+A reporting tool designed to simplify daily QA and UAT ticket validation status updates through email communication.
 
 **Key Features:**
 - Daily QA Ticket Validation Status
@@ -106,25 +170,65 @@ A Python-based reporting tool designed to streamline daily QA and UAT ticket val
 
 To simplify daily QA reporting, improve status visibility and streamline communication between QA team members, managers and team leads.
 
+*Note: These tools are described at a general level. Company source code and confidential internal information are not published.*
+
+---
+
+## 🤖 Automation & AI-Assisted Testing Exploration
+
+### Playwright + Claude AI + MCP
+
+A practical portfolio project exploring how AI can support browser automation and software testing.
+
+**Playwright Automation**
+- Browser Automation
+- Basic Playwright Concepts
+- End-to-End Testing Exploration
+
+**Claude-Assisted Development**
+- Playwright Test Script Generation
+- Understanding and Explaining Automation Code
+- AI-Assisted Script Review
+- Exploring Debugging Assistance
+
+**Claude + Playwright MCP**
+- Understanding Model Context Protocol
+- Exploring Playwright MCP Integration
+- AI-Assisted Browser Interaction
+- Natural-Language Browser Instructions
+
+**Project Objective:**
+
+To explore how AI and browser automation can support QA engineers in test creation, test execution and testing analysis while maintaining human validation.
+
+**Project Status:** In Progress
+
 ---
 
 ## 🌱 Currently Learning
 
 - Artificial Intelligence Fundamentals
-- Generative AI & Agentic AI
+- Generative AI
 - Large Language Models (LLMs)
-- Prompt Engineering
-- AI Applications in Software Testing
-- Exploring Anthropic Claude and related certification pathways
-- Practical AI-powered Application Development
+- Advanced Prompt Engineering
+- Claude AI Capabilities
+- APIs and AI Integrations
+- Retrieval-Augmented Generation (RAG)
+- Model Context Protocol (MCP)
+- AI Agents and Agentic AI
+- Playwright Automation
+- AI-Assisted Software Testing
+- Practical AI-Powered Application Development
 
 ---
 
-## 🎯 My Goal
+## 🎯 My Professional Goal
 
-My goal is to combine Software Quality Assurance with Artificial Intelligence and build practical solutions that make software testing smarter, more efficient and more effective.
+My goal is to combine my **8 years of Software Quality Assurance experience** with modern automation and Artificial Intelligence technologies.
 
-I believe in continuous learning, exploring new technologies and using innovation to solve real-world problems.
+I want to explore and build practical solutions that make software testing smarter, more efficient and more reliable.
+
+I believe in continuous learning, improving testing practices and using technology to solve real-world problems.
 
 ---
 
@@ -132,4 +236,4 @@ I believe in continuous learning, exploring new technologies and using innovatio
 
 Thank you for visiting my GitHub profile!
 
-Always Learning | Always Exploring | Always Building 🚀
+**Always Learning | Always Exploring | Always Building 🚀**
