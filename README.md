@@ -74,8 +74,47 @@ To combine Software Quality Assurance with Artificial Intelligence and build pra
 
 ---
 
+
+## 🛠️ Tools I've Developed
+
+### 1. Sprint Deck Summary
+**Category:** QA Productivity & Sprint Management
+
+Developed a tool to consolidate and summarise QA and UAT activities performed throughout a sprint.
+
+**Key Features:**
+- QA & UAT Ticket Validation Tracking
+- Regression Testing Activity Tracking
+- Bug Reporting Summary
+- Test Case Tagging in Repository
+- Key Feature Validation Across the Sprint
+
+**Purpose:**
+Provides a consolidated overview of sprint-level QA activities, helping teams review testing progress and maintain visibility into sprint deliverables.
+
+---
+
+### 2. Daily QA & UAT Ticket Validation Status
+**Category:** QA Reporting & Communication
+
+Developed a tool to provide daily QA and UAT ticket validation status through email communication.
+
+**Key Features:**
+- Daily QA Ticket Validation Status
+- Daily UAT Ticket Validation Status
+- Consolidated Daily Status Reports
+- Email Updates to Managers and Team Leads
+- Status Communication with the QA Team
+
+**Purpose:**
+Streamlines daily QA reporting, improves status visibility and reduces manual communication efforts.
+
+---
+
 ## 🤝 Let's Connect
 
 Thank you for visiting my profile!
 
 Always Learning | Always Exploring | Always Building 🚀
+
+
